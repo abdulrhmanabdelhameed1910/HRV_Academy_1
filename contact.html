@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Harvest Center</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Start header home section -->
+    <header class="navbar" id="navbar">
+      <div class="container navbar__inner">
+        <a href="index.html" class="navbar__logo">
+          <img src="img/logo.jpg" alt="Harvest Training and Education Center" />
+        </a>
+
+        <nav class="navbar__menu" id="navMenu">
+          <ul class="navbar__list">
+            <li><a href="index.html" class="navbar__link">Home</a></li>
+            <li><a href="about.html" class="navbar__link">About</a></li>
+            <li><a href="courses.html" class="navbar__link">Courses</a></li>
+            <li><a href="tracks.html" class="navbar__link">Tracks</a></li>
+            <li><a href="branches.html" class="navbar__link">Branches</a></li>
+            <li><a href="contact.html" class="navbar__link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <a href="contact.html" class="navbar__btn">Enroll Now</a>
+
+        <button
+          class="navbar__toggle"
+          id="navToggle"
+          type="button"
+          aria-label="Toggle menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+    <!-- End header home section -->
+
+    <!-- Page banner -->
+    <section class="page-hero">
+      <div class="container">
+        <h1>Contact Us</h1>
+        <div class="breadcrumb">
+          <a href="index.html">Home</a><span>/</span><span>Contact</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Contact ========== -->
+    <section class="contact" id="contact">
+      <div class="container contact__inner">
+        <div class="contact__info">
+          <span class="section__tag">Contact Us</span>
+          <h2 class="section__title">Ready to <span>start learning?</span></h2>
+          <p class="section__desc">
+            Send us your details and we'll reply on WhatsApp from the branch you
+            choose.
+          </p>
+
+          <div class="contact__list">
+            <a
+              href="https://www.google.com/maps/search/?api=1&amp;query=Harvest+Training+Center+El+Galaa+Mansoura"
+              target="_blank"
+              rel="noopener"
+              class="contact__item"
+            >
+              <span class="contact__icon icon-pin"></span>
+              <div>
+                <h4>Main Branch</h4>
+                <p>El-Galaa Street, Mansoura</p>
+              </div>
+            </a>
+
+            <a
+              href="https://wa.me/201026002033"
+              target="_blank"
+              rel="noopener"
+              class="contact__item"
+            >
+              <span class="contact__icon icon-wa"></span>
+              <div>
+                <h4>WhatsApp</h4>
+                <p>01026002033</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact__form" id="contactForm">
+          <div class="form__row">
+            <div class="form__group">
+              <label for="name">Full Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Your name"
+                required
+              />
+            </div>
+            <div class="form__group">
+              <label for="phone">Phone Number</label>
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="01xxxxxxxxx"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="form__row">
+            <div class="form__group">
+              <label for="branch">Branch</label>
+              <select id="branch" name="branch" required>
+                <option value="201026002033">Mansoura (Main)</option>
+                <option value="201501597016">New Damietta</option>
+                <option value="201024762995">Old Damietta</option>
+                <option value="201207752053">Port Said</option>
+                <option value="201069313893">Kafr El-Sheikh</option>
+              </select>
+            </div>
+            <div class="form__group">
+              <label for="course">Course</label>
+              <select id="course" name="course" required>
+                <option value="" disabled selected>Choose a course</option>
+                <option>Computer Skills</option>
+                <option>English for Kids</option>
+                <option>Summer Programs</option>
+                <option>Kids Programming</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form__group">
+            <label for="message">Message (optional)</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="4"
+              placeholder="Tell us how we can help..."
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--primary">
+            Send via WhatsApp
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <section class="block block--gray">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__tag">FAQ</span>
+          <h2 class="section__title">
+            Before you <span>send your message</span>
+          </h2>
+          <p class="section__desc">
+            A few quick answers about how contact works.
+          </p>
+        </div>
+        <div class="faq">
+          <details class="faq__item">
+            <summary>What happens when I press Send?</summary>
+            <p>
+              WhatsApp opens with a ready message that includes your details.
+              Just press send inside WhatsApp.
+            </p>
+          </details>
+          <details class="faq__item">
+            <summary>Who will reply to me?</summary>
+            <p>
+              The branch you select in the form. We reply to you on WhatsApp.
+            </p>
+          </details>
+          <details class="faq__item">
+            <summary>Can I contact a different branch?</summary>
+            <p>
+              Yes. Pick any branch in the form, or message a branch directly
+              from the Branches page.
+            </p>
+          </details>
+          <details class="faq__item">
+            <summary>Can I visit in person instead?</summary>
+            <p>
+              Of course. You are welcome at any of our five branches to meet the
+              team and register.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container cta__inner">
+        <div>
+          <h2>Prefer to visit us?</h2>
+          <p>
+            Drop by any of our five branches to meet the team and register in
+            person.
+          </p>
+        </div>
+        <a href="branches.html" class="btn btn--light">See Branches</a>
+      </div>
+    </section>
+
+    <!-- Start footer home section -->
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__brand">
+          <div class="footer__logo">
+            <img
+              src="img/logo.jpg"
+              alt="Harvest Training and Education Center"
+            />
+          </div>
+          <p>
+            Training and education programs for all ages, helping students and
+            professionals build real skills since 1987.
+          </p>
+        </div>
+
+        <div class="footer__col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="tracks.html">Tracks</a></li>
+            <li><a href="branches.html">Branches</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>Main Branch</h4>
+          <ul>
+            <li>El-Galaa Street, Mansoura</li>
+            <li>
+              <a
+                href="https://wa.me/201026002033"
+                target="_blank"
+                rel="noopener"
+                >01026002033</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>
+          &copy; 2026 Harvest Training and Education Center. All rights
+          reserved.
+        </p>
+      </div>
+    </footer>
+    <!-- End footer home section -->
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
